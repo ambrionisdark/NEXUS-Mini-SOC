@@ -202,3 +202,17 @@ NEXUS was developed as a hands-on cybersecurity project to understand and demons
 - Python-based security automation.
 
 **NEXUS — Monitor. Detect. Investigate.**
+
+## 📸 Dashboard Screenshots
+
+### 1. Dashboard Overview
+![NEXUS Dashboard](screenshots/dashboard.png)
+
+### 2. Alert Investigation & Case Management
+![Alert Investigation](screenshots/alert%20investigation%20%26%20case%20management.png)
+
+### 3. Incident Details
+![Incident Details](screenshots/incident%20details%20%26%20investigation.png)
+
+### 4. Live Windows Event Monitor
+![Live Event Monitor](screenshots/live%20windows%20update%20monitor.png)
